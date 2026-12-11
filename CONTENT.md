@@ -1,3 +1,4 @@
+[CONTENT.md](https://github.com/user-attachments/files/36197244/CONTENT.md)
 # The Discipline Desk: website content
 
 Everything the Whop website needs, in the order it appears. The finished page is `index.html`, a single file that works as is. Use this file if the Whop template wants the text in pieces.
@@ -51,7 +52,7 @@ Closing line: On day 29 you review your own numbers. On day 30 you write your ma
 | 1:1 Session | $125, 60 minutes | Bring one problem; leave with a written action plan |
 | 8-Week 1:1 Program | $697 | Weekly sessions; journal and ledger review; written 90-day plan; message support. Future sessions after the program are $75 each, if needed |
 
-Links: session and book use the Calendly 60-minute link; program uses the Google Form https://forms.gle/TmyiTUPEwzf9E9TQ9. Still to add: cohort checkout, workbook checkout, manifesto email signup.
+Links: book uses the Calendly 60-minute link; session uses the Whop link https://whop.com/the-discipline-desk/1-1-session-f6/; program uses the Google Form https://forms.gle/TmyiTUPEwzf9E9TQ9. cohort uses the Whop link https://whop.com/the-discipline-desk/jj-4e/. workbook uses the Whop link https://whop.com/the-discipline-desk/the-workbook-8d/. Still to add: manifesto email signup.
 
 ## Section: about
 **I'm JJ.** I coach prop-firm traders on what the charts do not show: what you do after a loss, near a payout, and at the end of a very long day. Coffee is involved. The 30-day program turns that into a daily routine you can follow and score. It is also much quieter than revenge trading.
