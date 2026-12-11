@@ -214,11 +214,8 @@ footer p{max-width:52rem;margin-top:8px}
 <section class="final" id="start">
  <div class="wrap">
   <h2 class="big">Start with the free manifesto.</h2>
-  <p class="intro">Twenty lines to read before every session. Enter your email and I will send it. I do not have the energy to spam you.</p>
-  <form id="f" novalidate>
-   <input id="email" type="email" autocomplete="email" placeholder="you@example.com" aria-label="Email address" required>
-   <button class="btn" type="submit">Send me the manifesto</button>
-  </form>
+  <p class="intro">Five rules to read before every session. Enter your email on the next page and they appear right away. I do not have the energy to spam you.</p>
+  <div style="margin-top:24px"><a class="btn" href="#start" data-go="guide">Get the manifesto</a></div>
  </div>
 </section>
 </main>
@@ -233,7 +230,7 @@ footer p{max-width:52rem;margin-top:8px}
 
 <script>
 /* ---- Edit these before sharing ---- */
-var LINKS={book:"https://calendly.com/jsteinhausllc/60m-tilt-triage",cohort:"https://whop.com/the-discipline-desk/jj-4e/",workbook:"https://whop.com/the-discipline-desk/the-workbook-8d/",session:"https://whop.com/the-discipline-desk/1-1-session-f6/",program:"https://forms.gle/TmyiTUPEwzf9E9TQ9",guide:""};   // paste your booking, checkout and email-signup URLs
+var LINKS={book:"https://calendly.com/jsteinhausllc/60m-tilt-triage",cohort:"https://whop.com/the-discipline-desk/jj-4e/",workbook:"https://whop.com/the-discipline-desk/the-workbook-8d/",session:"https://whop.com/the-discipline-desk/1-1-session-f6/",program:"https://forms.gle/TmyiTUPEwzf9E9TQ9",guide:"https://docs.google.com/forms/d/e/1FAIpQLSdzZKbvHd2Tz9HPs2pi7-nAmUu-Hrh7gSlo39fEQIumM-pGJA/viewform"};   // paste your booking, checkout and email-signup URLs
 var OFFERS=[
  {key:"cohort",feat:true,name:"Founding 30-Day Cohort",price:"$249",note:"First cohort, limited to 10 traders. $297 after.",items:["Four weekly group calls","Feedback on your weekly scorecard and journal","The workbook and the app","Prop-firm ledger setup help"],cta:"Join the founding cohort",who:"For traders who want a group and a deadline."},
  {key:"workbook",name:"The Workbook",price:"$49",note:"one time",items:["30-day PDF workbook","The app: scorecard, journal, ledger","Work through it on your own"],cta:"Get the workbook"},
@@ -257,7 +254,4 @@ var tt;function toast(m){var t=document.getElementById("toast");t.textContent=m;
 function go(k){var u=LINKS[k];if(u){window.open(u,"_blank","noopener");return true}toast("This button is not connected yet. Add its link in the page's LINKS settings.");return false}
 document.addEventListener("click",function(e){var a=e.target.closest("[data-go]");if(!a)return;var k=a.getAttribute("data-go");
  if(LINKS[k]){e.preventDefault();go(k)}else if(k!=="guide"){e.preventDefault();go(k)}});
-document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("email").value.trim();
- if(!/^\S+@\S+\.\S+$/.test(v)){toast("Enter a valid email address.");return}
- if(LINKS.guide){window.open(LINKS.guide,"_blank","noopener")}else{toast("Email signup is not connected yet. Add your signup link in LINKS.guide.")}});
 </script>
